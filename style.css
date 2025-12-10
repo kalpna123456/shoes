@@ -1,0 +1,334 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+header{
+    
+    box-shadow: 0 5px 10px rgb(0, 0, 0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.292);
+    z-index: 1000;
+    }
+    header h1{
+        text-align: center;
+        font-size: 50px;
+        font-style: oblique;
+    }
+    header h1:hover{
+        color: blanchedalmond;
+        font-style: italic;
+    }
+
+.product{
+    margin-top: 110px;
+    text-align: center;
+    
+}
+.main-img{
+    width: 100%;
+    border-radius: 10px;
+    height: 400px;
+    border: 1px solid #333;
+}
+.colors{
+    /* margin-top: 15px; */
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background-color: rgba(255, 228, 181, 0.781);
+    /* padding:10px  20px; */
+}
+.color-circle{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 1px solid #333;
+    cursor: pointer;
+    overflow: hidden;
+    /* padding: 10px 10px; */
+}
+.color-circle img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+.hero-content h1{
+    text-align: center;
+    font-size: 30px;
+    color: black;
+    padding: 50px;
+    font-weight: 400;
+    
+}
+.hero-content-img{
+    display: flex;
+}
+.hero-content-img-one{
+    border: 1px solid silver;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px;
+    
+}
+.hero-content-img-one p{
+    text-align: center;
+  font-weight: 200;
+    margin: 20px;
+}
+.hero-content-img img{
+    width: 300px;
+    border: 1px solid silver;
+    border-radius: 10px;    
+}
+.hero-content-img img:hover{
+    transform: scale(1.05);
+}
+.hero-content-text{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.hero-content-text img{
+    width: 300px;
+}
+
+.hero-content-text-one img:hover{
+ transform: scale(1.06);
+}
+.hero-content-text-one{
+    border: 1px solid silver;
+    padding: 10px;
+    height: 380px;
+}
+.circle{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.circle-one{
+    margin-top: 20px;
+    width: 40px;
+    height: 40px;
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 1px solid #333;
+    z-index: 100;
+}
+.circle-one img{
+   width: 100%;
+   height: 100%;
+}
+.hero-content-heels h1{
+    text-align: center;
+    padding: 50px;
+}
+.hero-content-heels-img{
+    display: flex;
+    padding: 30px;
+     animation: rotatcircle 2s infinite;
+}
+.hero-content-heels img{
+    width: 100px;
+    padding: 15px;
+    border-radius: 50%;
+    margin: 2px;
+    border: 2px solid silver;
+   
+   
+}
+/* .hero-content-heels img:hover{
+    content: url("heel 1.jpg");
+     transform: scale(1.2);
+     margin: 2px;
+} */
+
+@keyframes rotatcircle {
+    0%{
+        transform: translateX(-20%);
+    }
+    100%{
+        transform: translateX(5%)
+    }
+}
+
+.hero-content-heels-one{
+     display: flex;
+     padding: 30px;
+     animation: rotatcircles 2s infinite;
+}
+
+@keyframes rotatcircles {
+    0%{
+        transform: translateX(30%);
+    }
+    100%{
+        transform: translateX(5%)
+    }
+}
+.girls-shoes{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+  
+}
+.girls-shoes img{
+   width: 660px;
+   height: 500px;
+   
+}
+.girls-shoes-two h1{
+    padding: 30px;
+    text-align: center;
+}
+.girls-shoes-one{
+    position: relative;
+    display: flex;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 500px;
+    background-color: rgba(65, 64, 64, 0.5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    opacity: 1;
+    transition: opacily 0.3s;
+}
+.girls{
+    display: flex;
+    padding: 20px;
+}
+.girls img{
+    width: 200px;
+    border: 1px solid silver;
+    border-radius: 50%; 
+}
+.girls-one{
+    /* margin-left: 500px; */
+}
+.girls-one:hover{
+    content: url("red 1.jpg");
+  
+}
+.girls-two:hover{
+     content: url("pink 1.jpg");
+}
+.girls-three:hover{
+     content: url("yellow 1.jpg");
+}
+.girls-for:hover{
+     content: url("brwon 1.jpg");
+}
+.girls-five:hover{
+     content: url("white 1.jpg");
+}
+.girls-six:hover{
+     content: url("silver 1.jpg");
+}
+
+.collection{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+footer {
+  background-color: #111;
+  color: #fff;
+  padding: 50px 20px 20px;
+  margin-top: 50px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-box {
+  flex: 1 1 250px;
+  min-width: 200px;
+}
+
+.footer-box h3 {
+  color: #ff4b5c;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.footer-box p,
+.footer-box li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+  color: #ff4b5c;
+}
+
+.social-links a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #fff;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #ff4b5c;
+  transform: scale(1.1);
+}
+
+footer hr {
+  margin: 30px 0 10px;
+  border: 0;
+  border-top: 1px solid #333;
+}
+
+footer .copyright {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .social-links {
+    margin-top: 10px;
+  }
+}
+
+
+
